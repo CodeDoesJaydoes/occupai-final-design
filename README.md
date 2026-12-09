@@ -4,6 +4,14 @@ OccupAI is my final-year engineering design project for monitoring room occupanc
 
 **Jayden Jansen · Final-year engineering design project**
 
+## Design 3 portfolio
+
+- [Engineering report extract (PDF)](docs/design-3/occupai-design-3-report-extract.pdf) covers the problem definition, requirements, architecture, sensing, camera evaluation, API and forecasting.
+- [Final A1 poster (PDF)](docs/design-3/occupai-design-3-poster.pdf) summarises the project and the later doorway evaluation.
+- [Technical presentation (PDF)](docs/design-3/occupai-design-3-presentation.pdf) contains the eight Design 3 slides as a static copy.
+
+These documents record the academic design at the time of submission. The report and slides use the earlier 4×4 sensing configuration. The source in this repository includes a later 8×8 firmware revision. The final poster reports the later doorway evaluation with documented misses.
+
 ## What I built
 
 | Component | Engineering work |
