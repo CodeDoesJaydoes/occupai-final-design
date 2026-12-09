@@ -1,0 +1,257 @@
+{
+  "schema_version": 1,
+  "version": "za-2026-2027-reviewed-20261027-v2-hours",
+  "timezone": "Africa/Johannesburg",
+  "coverage_start": "2026-01-01",
+  "coverage_end": "2027-12-31",
+  "checked_at_local": "2026-10-27",
+  "source_urls": [
+    "https://www.gov.za/about-sa/public-holidays",
+    "https://www.gov.za/sites/default/files/gcis_document/201409/act36of1994.pdf"
+  ],
+  "update_policy": "Offline snapshot, reviewed as of checked date; future proclamations require a versioned update.",
+  "payday_policy": "15th/25th shifted backward past Saturday/Sunday and known South African holidays",
+  "holidays": [
+    {
+      "date": "2026-01-01",
+      "name": "New Year",
+      "kind": "statutory",
+      "known_from_utc": "1995-01-01T00:00:00Z",
+      "source": "https://www.gov.za/about-sa/public-holidays",
+      "known_from_basis": "statutory schedule; conservative date after Act commencement"
+    },
+    {
+      "date": "2026-03-21",
+      "name": "Human Rights",
+      "kind": "statutory",
+      "known_from_utc": "1995-01-01T00:00:00Z",
+      "source": "https://www.gov.za/about-sa/public-holidays",
+      "known_from_basis": "statutory schedule; conservative date after Act commencement"
+    },
+    {
+      "date": "2026-04-03",
+      "name": "Good Friday",
+      "kind": "statutory",
+      "known_from_utc": "1995-01-01T00:00:00Z",
+      "source": "https://www.gov.za/about-sa/public-holidays",
+      "known_from_basis": "statutory schedule; conservative date after Act commencement"
+    },
+    {
+      "date": "2026-04-06",
+      "name": "Family",
+      "kind": "statutory",
+      "known_from_utc": "1995-01-01T00:00:00Z",
+      "source": "https://www.gov.za/about-sa/public-holidays",
+      "known_from_basis": "statutory schedule; conservative date after Act commencement"
+    },
+    {
+      "date": "2026-04-27",
+      "name": "Freedom",
+      "kind": "statutory",
+      "known_from_utc": "1995-01-01T00:00:00Z",
+      "source": "https://www.gov.za/about-sa/public-holidays",
+      "known_from_basis": "statutory schedule; conservative date after Act commencement"
+    },
+    {
+      "date": "2026-05-01",
+      "name": "Workers",
+      "kind": "statutory",
+      "known_from_utc": "1995-01-01T00:00:00Z",
+      "source": "https://www.gov.za/about-sa/public-holidays",
+      "known_from_basis": "statutory schedule; conservative date after Act commencement"
+    },
+    {
+      "date": "2026-06-16",
+      "name": "Youth",
+      "kind": "statutory",
+      "known_from_utc": "1995-01-01T00:00:00Z",
+      "source": "https://www.gov.za/about-sa/public-holidays",
+      "known_from_basis": "statutory schedule; conservative date after Act commencement"
+    },
+    {
+      "date": "2026-08-09",
+      "name": "National Women",
+      "kind": "statutory",
+      "known_from_utc": "1995-01-01T00:00:00Z",
+      "source": "https://www.gov.za/about-sa/public-holidays",
+      "known_from_basis": "statutory schedule; conservative date after Act commencement"
+    },
+    {
+      "date": "2026-08-10",
+      "name": "National Women observed",
+      "kind": "observed",
+      "known_from_utc": "1995-01-01T00:00:00Z",
+      "source": "https://www.gov.za/sites/default/files/gcis_document/201409/act36of1994.pdf",
+      "known_from_basis": "Sunday-following-Monday rule in Act section 2(1)"
+    },
+    {
+      "date": "2026-09-24",
+      "name": "Heritage",
+      "kind": "statutory",
+      "known_from_utc": "1995-01-01T00:00:00Z",
+      "source": "https://www.gov.za/about-sa/public-holidays",
+      "known_from_basis": "statutory schedule; conservative date after Act commencement"
+    },
+    {
+      "date": "2026-11-04",
+      "name": "Local election",
+      "kind": "proclaimed",
+      "known_from_utc": "2026-09-16T00:00:00Z",
+      "known_from_basis": "conservative time after the Presidency statement dated 15 September; exact publication time not asserted",
+      "source": "https://www.thepresidency.gov.za/president-ramaphosa-declares-election-day-4-november-2026-public-holiday"
+    },
+    {
+      "date": "2026-12-16",
+      "name": "Reconciliation",
+      "kind": "statutory",
+      "known_from_utc": "1995-01-01T00:00:00Z",
+      "source": "https://www.gov.za/about-sa/public-holidays",
+      "known_from_basis": "statutory schedule; conservative date after Act commencement"
+    },
+    {
+      "date": "2026-12-25",
+      "name": "Christmas",
+      "kind": "statutory",
+      "known_from_utc": "1995-01-01T00:00:00Z",
+      "source": "https://www.gov.za/about-sa/public-holidays",
+      "known_from_basis": "statutory schedule; conservative date after Act commencement"
+    },
+    {
+      "date": "2026-12-26",
+      "name": "Goodwill",
+      "kind": "statutory",
+      "known_from_utc": "1995-01-01T00:00:00Z",
+      "source": "https://www.gov.za/about-sa/public-holidays",
+      "known_from_basis": "statutory schedule; conservative date after Act commencement"
+    },
+    {
+      "date": "2027-01-01",
+      "name": "New Year",
+      "kind": "statutory",
+      "known_from_utc": "1995-01-01T00:00:00Z",
+      "source": "https://www.gov.za/about-sa/public-holidays",
+      "known_from_basis": "statutory schedule; conservative date after Act commencement"
+    },
+    {
+      "date": "2027-03-21",
+      "name": "Human Rights",
+      "kind": "statutory",
+      "known_from_utc": "1995-01-01T00:00:00Z",
+      "source": "https://www.gov.za/about-sa/public-holidays",
+      "known_from_basis": "statutory schedule; conservative date after Act commencement"
+    },
+    {
+      "date": "2027-03-22",
+      "name": "Human Rights observed",
+      "kind": "observed",
+      "known_from_utc": "1995-01-01T00:00:00Z",
+      "source": "https://www.gov.za/sites/default/files/gcis_document/201409/act36of1994.pdf",
+      "known_from_basis": "Sunday-following-Monday rule in Act section 2(1)"
+    },
+    {
+      "date": "2027-03-26",
+      "name": "Good Friday",
+      "kind": "statutory",
+      "known_from_utc": "1995-01-01T00:00:00Z",
+      "source": "https://www.gov.za/about-sa/public-holidays",
+      "known_from_basis": "statutory schedule; conservative date after Act commencement"
+    },
+    {
+      "date": "2027-03-29",
+      "name": "Family",
+      "kind": "statutory",
+      "known_from_utc": "1995-01-01T00:00:00Z",
+      "source": "https://www.gov.za/about-sa/public-holidays",
+      "known_from_basis": "statutory schedule; conservative date after Act commencement"
+    },
+    {
+      "date": "2027-04-27",
+      "name": "Freedom",
+      "kind": "statutory",
+      "known_from_utc": "1995-01-01T00:00:00Z",
+      "source": "https://www.gov.za/about-sa/public-holidays",
+      "known_from_basis": "statutory schedule; conservative date after Act commencement"
+    },
+    {
+      "date": "2027-05-01",
+      "name": "Workers",
+      "kind": "statutory",
+      "known_from_utc": "1995-01-01T00:00:00Z",
+      "source": "https://www.gov.za/about-sa/public-holidays",
+      "known_from_basis": "statutory schedule; conservative date after Act commencement"
+    },
+    {
+      "date": "2027-06-16",
+      "name": "Youth",
+      "kind": "statutory",
+      "known_from_utc": "1995-01-01T00:00:00Z",
+      "source": "https://www.gov.za/about-sa/public-holidays",
+      "known_from_basis": "statutory schedule; conservative date after Act commencement"
+    },
+    {
+      "date": "2027-08-09",
+      "name": "National Women",
+      "kind": "statutory",
+      "known_from_utc": "1995-01-01T00:00:00Z",
+      "source": "https://www.gov.za/about-sa/public-holidays",
+      "known_from_basis": "statutory schedule; conservative date after Act commencement"
+    },
+    {
+      "date": "2027-09-24",
+      "name": "Heritage",
+      "kind": "statutory",
+      "known_from_utc": "1995-01-01T00:00:00Z",
+      "source": "https://www.gov.za/about-sa/public-holidays",
+      "known_from_basis": "statutory schedule; conservative date after Act commencement"
+    },
+    {
+      "date": "2027-12-16",
+      "name": "Reconciliation",
+      "kind": "statutory",
+      "known_from_utc": "1995-01-01T00:00:00Z",
+      "source": "https://www.gov.za/about-sa/public-holidays",
+      "known_from_basis": "statutory schedule; conservative date after Act commencement"
+    },
+    {
+      "date": "2027-12-25",
+      "name": "Christmas",
+      "kind": "statutory",
+      "known_from_utc": "1995-01-01T00:00:00Z",
+      "source": "https://www.gov.za/about-sa/public-holidays",
+      "known_from_basis": "statutory schedule; conservative date after Act commencement"
+    },
+    {
+      "date": "2027-12-26",
+      "name": "Goodwill",
+      "kind": "statutory",
+      "known_from_utc": "1995-01-01T00:00:00Z",
+      "source": "https://www.gov.za/about-sa/public-holidays",
+      "known_from_basis": "statutory schedule; conservative date after Act commencement"
+    },
+    {
+      "date": "2027-12-27",
+      "name": "Goodwill observed",
+      "kind": "observed",
+      "known_from_utc": "1995-01-01T00:00:00Z",
+      "source": "https://www.gov.za/sites/default/files/gcis_document/201409/act36of1994.pdf",
+      "known_from_basis": "Sunday-following-Monday rule in Act section 2(1)"
+    }
+  ],
+  "operating_schedule": {
+    "timezone": "Africa/Johannesburg",
+    "weekdays": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "start_minute": 480,
+    "end_minute": 1140,
+    "version": "za-daily-0800-1900-20261027-v1",
+    "confirmed_by_user": true,
+    "confirmed_date_local": "2026-10-27"
+  }
+}

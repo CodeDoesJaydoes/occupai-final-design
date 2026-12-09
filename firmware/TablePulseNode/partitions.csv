@@ -1,0 +1,8 @@
+# ESP32 with 4 MB flash. Reserve 92 KB NVS for the 64-event durable queue.
+# Name, Type, SubType, Offset, Size, Flags
+otadata, data, ota, 0xE000, 0x2000,
+app0, app, ota_0, 0x10000, 0x180000,
+app1, app, ota_1, 0x190000, 0x180000,
+nvs, data, nvs, 0x310000, 0x17000,
+spiffs, data, spiffs, 0x327000, 0xC9000,
+coredump, data, coredump, 0x3F0000, 0x10000,

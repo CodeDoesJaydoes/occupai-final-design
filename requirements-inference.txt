@@ -1,0 +1,6 @@
+# Laptop testing/inference environment. Use Python 3.11 or 3.12.
+ultralytics==8.4.105
+lap==0.5.13
+PyYAML==6.0.2
+Pillow==11.3.0
+onnxruntime==1.24.4

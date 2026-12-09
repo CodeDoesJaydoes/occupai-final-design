@@ -1,0 +1,8 @@
+# Isolated in vendor/python; do not install over the main OccupAI environment.
+coloredlogs==15.0.1
+flatbuffers==25.12.19
+humanfriendly==10.0
+ml_dtypes==0.6.0
+onnx==1.23.2
+onnxruntime==1.24.4
+protobuf==6.33.6
